@@ -1,0 +1,41 @@
+{
+  "name": "pai-prd-cli",
+  "version": "0.1.0",
+  "description": "Scaffold and validate PRDs against the Splitting Test methodology — atomic, verifiable, ideal-state criteria for AI-driven engineering work.",
+  "license": "MIT",
+  "author": "Ivan Mokan <ivan.mokan@imscout.org>",
+  "homepage": "https://github.com/MultiNavi/pai-prd-cli",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MultiNavi/pai-prd-cli.git"
+  },
+  "keywords": [
+    "prd",
+    "claude-code",
+    "ai-agents",
+    "splitting-test",
+    "ideal-state",
+    "spec-driven",
+    "cli",
+    "bun",
+    "typescript"
+  ],
+  "type": "module",
+  "bin": {
+    "pai-prd": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "bun build src/cli.ts --outdir dist --target node && chmod +x dist/cli.js",
+    "test": "bun test",
+    "dev": "bun run src/cli.ts"
+  },
+  "engines": {
+    "node": ">=18",
+    "bun": ">=1.0"
+  }
+}
